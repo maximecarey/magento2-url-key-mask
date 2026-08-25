@@ -10,6 +10,11 @@ class ProductUrlPathGenerator extends \Magento\CatalogUrlRewrite\Model\ProductUr
     const XML_PATH_URL_KEY_MASK = 'catalog/fields_masks/url_key_mask';
 
     /**
+     * @var string
+     */
+    protected $keyDefault;
+    
+    /**
      * @param \Magento\Store\Model\StoreManagerInterface $storeManager
      * @param \Magento\Framework\App\Config\ScopeConfigInterface $scopeConfig
      * @param \Magento\CatalogUrlRewrite\Model\CategoryUrlPathGenerator $categoryUrlPathGenerator
